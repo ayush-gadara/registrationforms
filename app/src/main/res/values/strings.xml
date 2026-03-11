@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Registration Forms</string>
+    <string name="enter_mobile_number">Enter Mobile Number</string>
+    <string name="enter_name">Enter Name</string>
+    <string name="submit">Submit</string>
+    <string name="enter_city">Enter City</string>
+    <string name="female">Female</string>
+</resources>

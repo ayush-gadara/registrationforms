@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ShowDataActivity">
+    <TableLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp"
+        android:stretchColumns="1">
+        <TableRow>
+            <TextView android:text="Name" android:textSize="16sp"/>
+            <TextView android:id="@+id/tvName" android:textSize="16sp"/>
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Mobile" android:textSize="16sp"/>
+            <TextView android:id="@+id/tvMobile" android:textSize="16sp"/>
+        </TableRow>
+        <TableRow>
+            <TextView android:text="City" android:textSize="16sp"/>
+            <TextView android:id="@+id/tvCity" android:textSize="16sp"/>
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Course" android:textSize="16sp"/>
+            <TextView android:id="@+id/tvCourse" android:textSize="16sp"/>
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Hostel" android:textSize="16sp"/>
+            <TextView android:id="@+id/tvHostel" android:textSize="16sp"/>
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Gender" android:textSize="16sp"/>
+            <TextView android:id="@+id/tvGender" android:textSize="16sp"/>
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Skill" android:textSize="16sp"/>
+            <TextView android:id="@+id/tvSkill" android:textSize="16sp"/>
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Date" android:textSize="16sp"/>
+            <TextView android:id="@+id/tvDate" android:textSize="16sp"/>
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Time" android:textSize="16sp"/>
+            <TextView android:id="@+id/tvTime" android:textSize="16sp"/>
+        </TableRow>
+    </TableLayout>
+
+</ScrollView>
